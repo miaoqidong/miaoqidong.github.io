@@ -1,0 +1,8 @@
+{
+  "adswitch": true,
+  "versionSwitch": {
+    "versionCode": 380,
+    "switch": false
+  },
+  "splashIntervalMins": 5
+}
